@@ -1,15 +1,15 @@
 #include <stdio.h>
 
 int main() {
-    int i,N;
+    int i,digit;
     printf("Enter a number: ");
     scanf("%d", &i);
     int j = i;
     int sum = 0;
     while (i > 0) {
-        N = i % 10;
+        digit = i % 10;
         int fact = 1;
-        for (int i = 1; i <= N; i++) {
+        for (int i = 1; i <= digit; i++) {
             fact = fact * i;
         }
 
